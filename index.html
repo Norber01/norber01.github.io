@@ -173,7 +173,7 @@ nav .cta{background:var(--deep);color:#fff}
 </style>
 <section id="roles" style="padding-top:0"><div class="wrap">
 <h2>Who does what</h2>
-<p class="lede">Clear ownership is how two people run many products at once.</p>
+<p class="lede">Norbert leads product development and customer-facing functionality. Frank leads infrastructure, databases and security. Both founders decide major technical and business questions together, on FN Mall and every other project.</p>
 <div class="roles" id="roles-grid"></div>
 </div></section>
 
@@ -188,13 +188,13 @@ nav .cta{background:var(--deep);color:#fff}
 </style>
 <section id="process" style="padding-top:0"><div class="wrap">
 <h2>How we build</h2>
-<p class="lede">We run an AI-assisted development workflow. The founders own the decisions and the quality; Claude AI speeds up the writing of code.</p>
+<p class="lede">Every product moves through the same three stages, and both founders sign off before anything reaches customers.</p>
 <div class="flow">
-<div class="soft step"><div class="n">1</div><h3>Norbert &amp; Frank</h3><p>Ideas, requirements, architecture and product decisions.</p></div>
-<div class="soft step ai"><div class="n">2</div><h3>Claude AI</h3><p>Code generation, implementation assistance and debugging, directed by the founders.</p></div>
-<div class="soft step"><div class="n">3</div><h3>Norbert &amp; Frank</h3><p>Code review, testing, deployment decisions, operations and final approval.</p></div>
+<div class="soft step"><div class="n">1</div><h3>Plan</h3><p>Requirements, architecture, user flows and business logic, agreed by Norbert and Frank before any code.</p></div>
+<div class="soft step ai"><div class="n">2</div><h3>Build</h3><p>Frontend, backend and infrastructure developed in parallel, using modern tools including AI-assisted coding.</p></div>
+<div class="soft step"><div class="n">3</div><h3>Review &amp; ship</h3><p>Code review, testing, security checks, deployment and ongoing monitoring.</p></div>
 </div>
-<p class="soft note">Our job is to make sure what gets built actually works, is secure, meets the business requirement and can be maintained. That is where our technical judgment goes.</p>
+<p class="soft note">We are accountable for every line that ships: it has to work, be secure, meet the business need and stay maintainable.</p>
 </div></section>
 
 <style>
@@ -238,7 +238,7 @@ web:'<circle cx="12" cy="12" r="8.5" stroke="#3a7bff"/><path d="M3.5 12h17M12 3.
 };
 const svg=k=>'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+I[k]+'</svg>';
 const P=[
-{n:'Status Mall',x:'marketplace',c:'Commerce',i:'cart',d:'Our flagship online marketplace platform, covering storefronts, customers and administration. Under active development.',t:['E-commerce','Web platform'],s:'Private repository',priv:1},
+{n:'FN Mall',x:'status-mall',c:'Commerce',i:'cart',d:'Our flagship online marketplace. Norbert leads the storefront, customer features and experience; Frank runs the databases, hosting, security and admin dashboard behind it.',t:['E-commerce','Firebase','Cloudflare','Admin dashboard'],s:'Private repository',priv:1},
 {n:'Ghana Courier & Logistics',x:'Delivery_app',r:'Norber01/Delivery_app',c:'Commerce',i:'truck',d:'Nationwide courier platform with central dispatch, pickup and delivery riders, warehouse scan-in and one-time recipient codes for proof of delivery.',t:['TypeScript','pnpm monorepo','Firebase','Cloud Functions']},
 {n:'FuNPath',x:'Kid_game',r:'Norber01/Kid_game',c:'Learning & games',i:'book',d:'Learning platform for Ghanaian learners from Basic 4 to SHS: lessons, server-marked quizzes, skill games, a tomato-market business simulation and a create studio.',t:['TypeScript','Firebase','Workers','Monorepo']},
 {n:'Siwu Connect',x:'Siwu_Connect',r:'Norber01/Siwu_Connect',c:'Community',i:'people',d:'Community platform for the five Siwu-speaking Akpafu towns, linking residents, Ghanaians elsewhere and the diaspora. Phase 1 MVP built and tested.',t:['TypeScript','Firebase','Vitest','Playwright']},
@@ -269,9 +269,9 @@ const F=[
 ['alx-pre_course','Norber01','Pre-course work','2023']
 ];
 const R=[
-{h:'Norbert Dovi',k:'Head of Product Development',l:['Defines product requirements and technical specifications','Designs frontends, layouts and user interfaces','Sets application logic and business workflows','Directs Claude on frontend and backend features','Reviews, tests and evaluates generated code','Manages GitHub repositories, commits and code integration','Oversees customer management features','Makes product and design decisions']},
-{h:'Frank Tetteh Kwami',k:'Head of Infrastructure & Technology Operations',l:['Defines infrastructure and technical requirements','Oversees database architecture and management','Manages hosting and cloud infrastructure','Runs Cloudflare and Firebase configuration','Oversees cybersecurity and system protection','Manages the administrative dashboard','Leads technical quality control and testing','Monitors performance, reliability and stability']},
-{h:'Shared',k:'Both co-founders',sh:1,l:['Business strategy and planning','Product vision and decision-making','Testing and approving new features','Troubleshooting technical problems','Managing AI-assisted development','Platform improvements','Partnerships and future expansion']}
+{h:'Norbert Dovi',k:'Head of Product Development · Frontend, backend, UI/UX & customer experience',l:['Frontend development and website design','Backend development and application functionality','UI/UX design and user experience','Application logic and business processes','GitHub management, including pushing, pulling and code integration','Customer management and customer-facing features','Customer experience and service functionality','Development and implementation of new features','Product design and functionality coordination']},
+{h:'Frank Tetteh Kwami',k:'Head of Infrastructure & Technology Operations · Cybersecurity, database, hosting & technical operations',l:['Database management and administration','Hosting and cloud infrastructure management','Cloudflare configuration and management','Firebase infrastructure management','Cybersecurity and system protection','Admin dashboard oversight and management','Technical quality control and testing','Framework adjustments and technical maintenance','System performance, stability and reliability monitoring']},
+{h:'Shared',k:'Both co-founders',sh:1,l:['Strategic planning and decision-making','Overall FN Mall development and expansion','Technical reviews and quality assurance','Feature planning and implementation priorities','Long-term business growth and innovation']}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cats=['All',...new Set(P.map(p=>p.c))];
